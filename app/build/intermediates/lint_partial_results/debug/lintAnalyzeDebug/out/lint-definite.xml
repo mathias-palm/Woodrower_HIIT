@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="incidents">
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="15"
+            column="9"
+            startOffset="355"
+            endLine="15"
+            endColumn="23"
+            endOffset="369"/>
+    </incident>
+
+    <incident
+        id="RedundantLabel"
+        severity="warning"
+        message="Redundant label can be removed">
+        <fix-attribute
+            description="Delete label"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="label"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="26"
+            column="13"
+            startOffset="1233"
+            endLine="26"
+            endColumn="45"
+            endOffset="1265"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.4.1 is available: 9.9.4">
+        <fix-replace
+            description="Update to 9.9.4"
+            oldString="9.4.1"
+            replacement="9.9.4"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="80"
+            endOffset="144"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 9.2.1 is available: 9.5.3">
+        <fix-replace
+            description="Replace with 9.5.3"
+            family="Update versions"
+            oldString="9.2.1"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdk` than 36 is available: 37">
+        <fix-replace
+            description="Set compileSdk to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="10"
+            column="5"
+            startOffset="238"
+            endLine="10"
+            endColumn="20"
+            endOffset="253"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.18.0 is available: 1.19.1">
+        <fix-replace
+            description="Change to 1.19.1"
+            family="Update versions"
+            oldString="1.18.0"
+            replacement="1.19.1"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="4"
+            column="11"
+            startOffset="53"
+            endLine="4"
+            endColumn="19"
+            endOffset="61"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="137"
+            endLine="8"
+            endColumn="21"
+            endOffset="145"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="137"
+            endLine="8"
+            endColumn="21"
+            endOffset="145"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-compose than 2.10.0 is available: 2.11.1">
+        <fix-replace
+            description="Change to 2.11.1"
+            family="Update versions"
+            oldString="2.10.0"
+            replacement="2.11.1"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="8"
+            column="13"
+            startOffset="137"
+            endLine="8"
+            endColumn="21"
+            endOffset="145"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.compose:compose-bom than 2024.09.00 is available: 2026.12.00">
+        <fix-replace
+            description="Change to 2026.12.00"
+            family="Update versions"
+            oldString="2024.09.00"
+            replacement="2026.12.00"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="10"
+            column="14"
+            startOffset="186"
+            endLine="10"
+            endColumn="26"
+            endOffset="198"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.android than 2.2.10 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.2.10"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.compose than 2.2.10 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.2.10"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlin.plugin.serialization than 2.2.10 is available: 2.5.0">
+        <fix-replace
+            description="Change to 2.5.0"
+            family="Update versions"
+            oldString="2.2.10"
+            replacement="2.5.0"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="3"
+            column="10"
+            startOffset="34"
+            endLine="3"
+            endColumn="18"
+            endOffset="42"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-serialization-json than 1.7.1 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.7.1"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="$HOME/Woodrower_HIIT/gradle/libs.versions.toml"
+            line="11"
+            column="21"
+            startOffset="219"
+            endLine="11"
+            endColumn="28"
+            endOffset="226"/>
+    </incident>
+
+    <incident
+        id="SetWorldReadable"
+        severity="warning"
+        message="Setting file permissions to world-readable can be risky, review carefully">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/model/WorkoutPlan.kt"
+            line="152"
+            column="9"
+            startOffset="5840"
+            endLine="152"
+            endColumn="38"
+            endOffset="5869"/>
+    </incident>
+
+    <incident
+        id="SetWorldReadable"
+        severity="warning"
+        message="Setting file permissions to world-readable can be risky, review carefully">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/model/WorkoutPlan.kt"
+            line="184"
+            column="17"
+            startOffset="7031"
+            endLine="184"
+            endColumn="46"
+            endOffset="7060"/>
+    </incident>
+
+    <incident
+        id="SetWorldReadable"
+        severity="warning"
+        message="Setting file permissions to world-readable can be risky, review carefully">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/model/WorkoutPlan.kt"
+            line="241"
+            column="17"
+            startOffset="8796"
+            endLine="241"
+            endColumn="46"
+            endOffset="8825"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="Unnecessary; `SDK_INT` is always >= 34">
+        <fix-data conditional="true"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/MainActivity.kt"
+            line="108"
+            column="13"
+            startOffset="4703"
+            endLine="108"
+            endColumn="59"
+            endOffset="4749"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+                startOffset="2546"
+                endOffset="2560"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+            line="65"
+            column="25"
+            startOffset="2546"
+            endLine="65"
+            endColumn="39"
+            endOffset="2560"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+                startOffset="2662"
+                endOffset="2676"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+            line="67"
+            column="34"
+            startOffset="2662"
+            endLine="67"
+            endColumn="48"
+            endOffset="2676"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+                startOffset="2766"
+                endOffset="2780"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+            line="69"
+            column="32"
+            startOffset="2766"
+            endLine="69"
+            endColumn="46"
+            endOffset="2780"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+                startOffset="2871"
+                endOffset="2885"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/HiitViewModel.kt"
+            line="71"
+            column="36"
+            startOffset="2871"
+            endLine="71"
+            endColumn="50"
+            endOffset="2885"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/bluetooth/RowingBluetoothManager.kt"
+                startOffset="2500"
+                endOffset="2514"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/woodrowerhiit/bluetooth/RowingBluetoothManager.kt"
+            line="64"
+            column="29"
+            startOffset="2500"
+            endLine="64"
+            endColumn="43"
+            endOffset="2514"/>
+    </incident>
+
+</incidents>

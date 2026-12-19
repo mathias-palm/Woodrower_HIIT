@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.woodrowerhiit.WorkoutEngineTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-19T15:16:41.710Z" hostname="leno-mp" time="0.048">
+  <properties/>
+  <testcase name="next resistance and countdown reflect current segment" classname="com.example.woodrowerhiit.WorkoutEngineTest" time="0.041"/>
+  <testcase name="start emits first resistance and begins at segment zero" classname="com.example.woodrowerhiit.WorkoutEngineTest" time="0.001"/>
+  <testcase name="pause stops time and resume continues" classname="com.example.woodrowerhiit.WorkoutEngineTest" time="0.001"/>
+  <testcase name="start cannot be called twice" classname="com.example.woodrowerhiit.WorkoutEngineTest" time="0.001"/>
+  <testcase name="ticks advance through segments with resistance events at boundaries" classname="com.example.woodrowerhiit.WorkoutEngineTest" time="0.001"/>
+  <testcase name="empty plan cannot start" classname="com.example.woodrowerhiit.WorkoutEngineTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

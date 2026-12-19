@@ -1,0 +1,9 @@
+com.example.woodrowerhiit.app-pngs-0 /home/vibecode/Woodrower_HIIT/app/build/generated/res/pngs/release
+com.example.woodrowerhiit.app-resValues-1 /home/vibecode/Woodrower_HIIT/app/build/generated/res/resValues/release
+com.example.woodrowerhiit.app-updated_navigation_xml-2 /home/vibecode/Woodrower_HIIT/app/build/generated/updated_navigation_xml/release
+com.example.woodrowerhiit.app-packageReleaseResources-3 /home/vibecode/Woodrower_HIIT/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.example.woodrowerhiit.app-packageReleaseResources-4 /home/vibecode/Woodrower_HIIT/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.example.woodrowerhiit.app-release-5 /home/vibecode/Woodrower_HIIT/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.example.woodrowerhiit.app-main-6 /home/vibecode/Woodrower_HIIT/app/src/main/res
+com.example.woodrowerhiit.app-release-7 /home/vibecode/Woodrower_HIIT/app/src/release/res
+gradleHome-0 /home/vibecode/.gradle
